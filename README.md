@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/icon.png" width="96" alt="Thumbnail Preview icon"></p>
-<h1 align="center">Thumbnail Preview</h1>
-<p align="center"><b>See your YouTube thumbnail the way viewers will.</b><br>A free tool that shows it at its real sizes before you upload.<br>Built by <b>Deepak Chhajer</b>.</p>
+<h1 align="center">YouTube Thumbnail Preview</h1>
+<p align="center"><b>See your YouTube thumbnail the way viewers will.</b><br>A free tool that shows it at its real sizes before you upload.<br>Built by <a href="https://deepakchhajer.github.io/deepak-portfolio/"><b>Deepak Chhajer</b></a>.</p>
 
 <p align="center">
   <a href="https://deepakchhajer.github.io/thumbnail-preview/"><b>Open the tool</b></a> ·
