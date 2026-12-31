@@ -28,4 +28,4 @@ The size checks follow [YouTube's thumbnail rules](https://support.google.com/yo
 
 ## Credits
 
-Built by [Deepak Chhajer](https://github.com/deepakchhajer) in plain HTML, CSS and JavaScript. The font is Mona Sans, under the [SIL Open Font License](FONT-LICENCE.txt). Not made by or connected with YouTube.
+Built by [Deepak Chhajer](https://github.com/deepakchhajer) in plain HTML, CSS and JavaScript. The font is Mona Sans, under the [SIL Open Font License](docs/mona-sans-font-licence.txt). Not made by or connected with YouTube.
