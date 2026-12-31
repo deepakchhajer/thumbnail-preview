@@ -6,9 +6,9 @@ A free YouTube thumbnail preview tool. Add your thumbnail and title, and see the
 
 ## Use it
 
-1. Open [index.html](https://github.com/deepakchhajer/thumbnail-preview/blob/main/index.html) and click the download button at the top right of the file.
-2. Double-click the downloaded file. It opens in your browser, even offline.
-3. Choose, drop or paste your thumbnail.
+**[Open Thumbnail Preview](https://deepakchhajer.github.io/thumbnail-preview/)**, then choose, drop or paste your thumbnail.
+
+To use it offline, open [index.html](https://github.com/deepakchhajer/thumbnail-preview/blob/main/index.html), click the download button at the top right of the file, and double-click the file you get.
 
 Nothing to install, and nothing is uploaded. Your pictures stay in your browser.
 
